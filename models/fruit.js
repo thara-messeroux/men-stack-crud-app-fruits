@@ -12,4 +12,4 @@ const fruitSchema = new mongoose.Schema({
 
 // make a model and export it
 
-module.exports = mongoose.Model('Fruit', fruitSchema)
+module.exports = mongoose.model('Fruit', fruitSchema)
